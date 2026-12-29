@@ -4,7 +4,7 @@
 # Repack dari .pkg.tar.zst resmi di rilis upstream. Tidak build dari source.
 
 pkgname=cordial-bin
-pkgver=0.37.6
+pkgver=0.37.7
 pkgrel=1
 pkgdesc="Run Roblox's official Android build natively (downloaded on first run)"
 arch=('x86_64')
@@ -54,10 +54,10 @@ install="$pkgname.install"
 # CI's makepkg already stripped the binaries.
 options=('!strip' '!debug')
 source=(
-  "https://github.com/luohoa97/cordial/releases/download/v0.37.6/cordial-0.37.6-1-x86_64.pkg.tar.zst"
+  "https://github.com/luohoa97/cordial/releases/download/v0.37.7/cordial-0.37.7-1-x86_64.pkg.tar.zst"
 )
 sha256sums=(
-  'ebf5a183b8c87818044887bc16608082a470dde9c0e5823d68ee2363f76d89f0'
+  'd688499cc6f424e73ed79866ce26f5229bdf4bcf39c0d3714e4f64dc741d4b86'
 )
 
 package() {
